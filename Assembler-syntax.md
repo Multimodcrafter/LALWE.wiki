@@ -3,7 +3,7 @@
 The LALWE assembler is built up from the following schematic:  
 `Mnemonic [argument1] [argument2] [...]`  
 Each line of code is in itself one single instruction. Every instruction consists of a mnemonic and a variable amount of arguments. Some mnemonics require no arguments, some require one and some require two arguments. The only exception is the function call which requires at least one argument (the function name) and then demands as many additional arguments as the amount of parameters for the function to be called. You may put an arbitrary amount of spaces between the words but you must not put tabs between them. The first word is always expected to be the mnemonic and the order of the arguments (given that a mnemonic requires more than one argument) does always matter.
-## identifier syntax
+## Identifier syntax
 Each argument can be either a number or an identifier. Identifiers must always be defined **before** they are used (exception: a label may be used before it's defined). An identifier can contain both upper- and lowercase letters, digits and underlines but must not contain any other character nor begin with a number. Furthermore, you are not allowed to use a mnemonic as an identifier  
 ### Examples of custom identifiers
     variable1 -- valid
