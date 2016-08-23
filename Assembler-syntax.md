@@ -24,7 +24,7 @@ If you use a number as an argument, you can either use a plain number (=absolute
     loc[2]
     par[5]
     reg[16]
-Please note that it's recommended to access registers via their proper identifiers to avoid confusion. A list of the register identifiers can be found on the `TODO: link register page` page. Last but not least, all identifiers and numbers (absolute or relative) can be prefixed with an asterisk (\*). If you do this, you tell the processor that you don't want it to use the **address** that the identifier/number represents, but the **value at that address** instead.
+Please note that it's recommended to access registers via their proper identifiers to avoid confusion. A list of the register identifiers can be found on the [registers](https://github.com/Multimodcrafter/LALWE/wiki/Registers) page. Last but not least, all identifiers and numbers (absolute or relative) can be prefixed with an asterisk (\*). If you do this, you tell the processor that you don't want it to use the **address** that the identifier/number represents, but the **value at that address** instead.
 ## Comment syntax
 You can insert comments into your code by prefixing a line with a number sign (\#). Note that you may only insert comments on separate lines. Inserting comments after an instruction on the same line is **not** supported. The assembler will ignore any line that is prefixed with a number sign.
 ## Macro syntax
