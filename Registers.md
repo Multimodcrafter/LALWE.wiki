@@ -27,5 +27,6 @@ The flag register is displayed beneath the ALU. Instead of showing a number (whi
 * Zero: True when the result is zero
 * Overflow: True when the result is too big to fit in a 32-bit integer
 * Carry: represents the 33-rd bit of the result
+
 The flag register is only updated when the ALU performs a calculation and not if the accumulator's value changes by any other means.
 Code identifier: `fla`
