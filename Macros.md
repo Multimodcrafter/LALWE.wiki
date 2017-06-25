@@ -6,7 +6,7 @@ The "define" macro defines an identifier for a variable. If it is used in the ma
 Syntax: `define <identifier>`
 
 ### Label
-The colon (:) is used to define a label. labels refer to the address of the instruction **after** their definition and are internally treated like an absolute value when used in the code. Usually, labels are used in conjunction with a jump instruction, however, they may be used with any other mnemonic that demands an argument too.  
+The colon (:) is used to define a label. labels refer to the address of the instruction **after** their definition and are internally treated like an absolute value (= the address of the instruction) when used in the code. Usually, labels are used in conjunction with a jump instruction, however, they may be used with any other mnemonic that demands an argument too.  
 Syntax: `:<identifier>`
 
 ### Function and endfunction
