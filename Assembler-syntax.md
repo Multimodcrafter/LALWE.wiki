@@ -13,18 +13,16 @@ Each argument can be either a number or an identifier. Identifiers must always b
     3variable -- invalid
     var-4?2&ä -- invalid
     add -- invalid
-If you use a number as an argument, you can either use a plain number (=absolute) or an offset number (=relative). All you need to do to offset a number, is to wrap it in brackets and then prefix it with a pointer. There are four available pointers:
+If you use a number as an argument, you can either use a plain number (=absolute) or an offset number (=relative). All you need to do to offset a number, is to wrap it in brackets and then prefix it with a pointer. There are three available pointers:
 * dpt -- the datapointer (for global variables)
 * loc -- the framepointer in reverse mode (for local variables)
 * par -- the framepointer in normal mode (for parameters)
-* reg -- the register-address-translation-pointer (for registers)
 
 ### Examples of offset numbers
     dpt[237]
     loc[2]
     par[5]
-    reg[16]
-Please note that it's recommended to access registers via their proper identifiers to avoid confusion. A list of the register identifiers can be found on the [registers](https://github.com/Multimodcrafter/LALWE/wiki/Registers) page. Last but not least, all identifiers and numbers (absolute or relative) can be prefixed with an asterisk (\*). If you do this, you tell the processor that you don't want it to use the **address** that the identifier/number represents, but the **value at that address** instead.
+A list of the register identifiers can be found on the [registers](https://github.com/Multimodcrafter/LALWE/wiki/Registers) page. Last but not least, all identifiers and numbers (absolute or relative) can be prefixed with an asterisk (\*). If you do this, you tell the processor that you don't want it to use the **address** that the identifier/number represents, but the **value at that address** (in memory) instead.
 ## Comment syntax
 You can insert comments into your code by prefixing a line with a number sign (\#). Note that you may only insert comments on separate lines. Inserting comments after an instruction on the same line is **not** supported. The assembler will ignore any line that is prefixed with a number sign.
 ## Macro syntax
